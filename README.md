@@ -4,7 +4,7 @@
 
 <div align="left">
   <img src="https://github-readme-stats-lac-nu-13.vercel.app/api?username=ybkang1108&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&card_width=420" height="180"/>
-  <!--<img src="https://github-readme-stats-lac-nu-13.vercel.app/api/top-langs/?username=babirakkk&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&card_width=360" height="180"/>-->
+  <!--<img src="https://github-readme-stats-lac-nu-13.vercel.app/api/top-langs/?username=ybkang1108&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&card_width=360" height="180"/>-->
 </div>
 
 <br/>
